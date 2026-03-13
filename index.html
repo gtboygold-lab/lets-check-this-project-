@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GTBOYGOLD PROJECT</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+<script>
+
+function showSection(sectionId){
+
+let sections = document.querySelectorAll(".page-section");
+
+sections.forEach(function(section){
+section.classList.remove("active");
+});
+
+document.getElementById(sectionId).classList.add("active");
+
+}
+
+window.onload = function(){
+showSection("about");
+}
+
+</script>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<h2 class="logo">GTBOYGOLD</h2>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#interest">Interest</a></li>
+<li><a href="#goals">Goals</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero animate">
+<img src="images/20260116_123217.jpg"" alt="Profile" class="profile-img">
+<h1>GTBOYGOLD PROJECT</h1>
+<p>Cyber Security Student | Tech Enthusiast | Future Security Expert</p>
+</section>
+
+<!-- INTRODUCTION -->
+<section id="about" class="section 
+page-section">
+<h2>Introduction</h2>
+<p>
+Hello! I am <b>Temitayo Gideon Bankole (GTBOY)</b> from the Department of Cyber Security at <b>Ladoke Akintola University</b>. I love technology and digital security. I enjoy learning how computers work and how to protect them.
+</p>
+</section>
+
+<!-- INTEREST -->
+<section id="interest" class="section page-section">
+<h2>Why I Am Interested In Cyber Security</h2>
+<p>
+Cyber security is essential in today's world. I want to understand how systems are attacked and how to defend them. My goal is to gain the skills needed to secure networks, systems, and digital data.
+</p>
+</section>
+
+<!-- GOALS -->
+<section id="goals" class="section page-section">
+<h2>Things I Want To Learn In This Course</h2>
+<ul>
+<li>Protect computer systems and networks from attacks</li>
+<li>Ethical hacking and vulnerability testing</li>
+<li>Cyber threat detection and prevention</li>
+</ul>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section page-section">
+<h2>Contact Me</h2>
+<p>📞 Phone: 08070825560</p>
+<p>📧 Email: gtboygold@gmail.com</p>
+<p>🎵 TikTok: Gtboygold</p>
+<p>📷 Instagram: GTBOYGOLD05</p>
+</section>
+
+<!-- FOOTER -->
+<footer class="animate">
+<p>© 2026 GTBOYGOLD | Cyber Security Portfolio</p>
+</footer>
+
+<script>
+// Scroll animation
+const animated = document.querySelectorAll('.animate');
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+    if(entry.isIntersecting){
+        entry.target.classList.add('show');
+    }
+});
+},{threshold:0.2});
+
+animated.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
